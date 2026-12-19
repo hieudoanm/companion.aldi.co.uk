@@ -12,7 +12,7 @@ pnpm run dev        # development server
 pnpm run build      # static export → out/
 pnpm run lint
 pnpm run typecheck
-pnpm run test       # vitest unit tests
+pnpm run test       # vitest unit tests with enforced v8 coverage
 ```
 
 ## Structure
@@ -40,7 +40,8 @@ pnpm run test       # vitest unit tests
   enforcement, dietary name exclusions, unit-cost parsing, staple ranking, and
   heat-and-eat pack-value ranking.
 - `public/` — monochrome favicon/logo/Open Graph assets plus robots/humans/llms
-  metadata.
+  metadata. Brand assets are generated from canonical sources in the repository
+  root `assets/` directory; do not edit exported PNG/ICO files directly.
 
 ## Conventions
 

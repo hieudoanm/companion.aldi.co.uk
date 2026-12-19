@@ -1,6 +1,7 @@
 node_modules/
 .next/
 out/
+coverage/
 .turbo/
 .venv/
 __pycache__/

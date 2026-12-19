@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="20">
+  <rect width="1280" height="640" fill="#000000"/>
+  <rect x="12" y="12" width="1256" height="616" rx="28" fill="#0a0a0a" stroke="#262626" stroke-width="2"/>
+  <path d="M12 68V40a28 28 0 0 1 28-28h1200a28 28 0 0 1 28 28v28H12Z" fill="#171717"/>
+  <circle cx="56" cy="40" r="8" fill="#525252"/>
+  <circle cx="84" cy="40" r="8" fill="#737373"/>
+  <circle cx="112" cy="40" r="8" fill="#a3a3a3"/>
+  <text x="640" y="47" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace" font-size="17" fill="#8a8a8a">aldi uk companion — zsh</text>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.15s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="126"><tspan fill="#737373">$</tspan> <tspan fill="#ffffff">pnpm data:sync</tspan></text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.70s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="168" fill="#a3a3a3">synced 4,040 unique products · exported schema-2 catalogue.json</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="2.35s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="210"><tspan fill="#737373">$</tspan> <tspan fill="#ffffff">pnpm data:summary</tspan></text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="2.90s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="252" fill="#d4d4d4">products: 4,040 · price range: £0.09–£69.99 · average £2.80</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="3.45s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="294" fill="#a3a3a3">top departments: Food Cupboard · Chilled Food · Fresh Food</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="4.10s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="336"><tspan fill="#737373">$</tspan> <tspan fill="#ffffff">pnpm build</tspan></text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="4.65s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="378" fill="#d4d4d4">static export: / · /meal-deals/ · /products/ · /data/</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="5.20s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="420" fill="#a3a3a3">base path: /companion.aldi.co.uk</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="5.90s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="462"><tspan fill="#737373">$</tspan> <tspan fill="#ffffff">open https://hieudoanm.github.io/companion.aldi.co.uk/meal-deals/</tspan></text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="6.45s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="504" fill="#d4d4d4">compare £/kg · filter staples · copy a £1.94 curry shopping list</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="7.00s" dur="0.25s" fill="freeze"/>
+    <text x="44" y="536"><tspan fill="#737373">$</tspan> <tspan fill="#ffffff">█</tspan></text>
+  </g>
+</svg>

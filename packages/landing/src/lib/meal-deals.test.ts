@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { products, type CatalogueProduct } from './catalogue';
 import {
+  availableMealStyles,
   bestValueStaples,
   buildMealDeals,
   cuisineShelves,
@@ -97,6 +98,24 @@ describe('buildMealDeals', () => {
     expect(deals).toHaveLength(1);
     expect(deals[0].cuisine).toBe('South Asian-inspired');
   });
+
+  it('sorts by basket coverage when requested', () => {
+    const deals = buildMealDeals(products, { sort: 'fullest' });
+    expect(deals.length).toBeGreaterThan(1);
+    for (let index = 1; index < deals.length; index += 1) {
+      expect(deals[index - 1].coverage).toBeGreaterThanOrEqual(
+        deals[index].coverage
+      );
+    }
+  });
+
+  it('exposes unique meal-style options with an all-styles first option', () => {
+    const styles = availableMealStyles();
+    expect(styles[0]).toEqual({ value: 'all', label: 'All meal styles' });
+    expect(new Set(styles.map((style) => style.value)).size).toBe(
+      styles.length
+    );
+  });
 });
 
 describe('unit and pack parsing', () => {
@@ -114,6 +133,8 @@ describe('unit and pack parsing', () => {
       unit: 'each',
     });
     expect(formatUnitCost({ pence: 52, unit: 'kg' })).toBe('£0.52/kg');
+    expect(parseComparisonCost('not a comparison price')).toBeNull();
+    expect(parseComparisonCost('£1.00/0 KG')).toBeNull();
   });
 
   it('parses metric pack sizes and rejects counted packs', () => {

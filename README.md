@@ -30,6 +30,8 @@ companion.aldi.co.uk/
 │       ├── src/components/      # shared molecules + catalogue explorer
 │       ├── src/data/            # committed SQLite-derived catalogue.json
 │       └── src/lib/             # product filtering, CSV, meal-deal engine, tests
+├── docs/                        # normative product + engineering specification
+├── assets/                      # canonical monochrome branding/demo SVGs + generators
 ├── .github/workflows/ci.yaml    # Python tests, landing quality, Pages deployment
 ├── pnpm-workspace.yaml          # JavaScript workspace
 └── turbo.json                   # landing task orchestration
@@ -106,6 +108,19 @@ The engine is deliberately conservative:
 - Cuisine labels mean “inspired by” keyword-matched ingredients and flavour shortcuts, not claims of cultural authenticity.
 
 The page also ranks heat-and-eat foods by pack grams per pound, surfaces low-unit-cost staple ingredients, lists international flavour products under £1, and provides copyable shopping lists.
+
+## Documentation and assets
+
+The normative product and engineering specification lives in [`docs/`](docs/README.md), covering requirements, architecture, data contracts, UI/UX, testing, deployment, and operations.
+
+Canonical monochrome branding and terminal-demo sources live in [`assets/`](assets/README.md). Regenerate derived files with:
+
+```bash
+./assets/svg-to-png.sh
+./assets/sync-assets.sh
+```
+
+The brand mark uses the same Phosphor `PiBarcodeBold` lineage as the application's `react-icons/pi` navigation mark. It is not an Aldi logo and does not use Aldi trade dress.
 
 ## Validation
 

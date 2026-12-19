@@ -5,6 +5,8 @@ Unofficial static product catalogue explorer for public Aldi UK product and pric
 - Data ingestion: packages/data (Python, uv, SQLite)
 - Static site: packages/landing (Next.js, Tailwind CSS, daisyUI)
 - Meal deals: whole-pack checkout baskets, not per-serving or dietary certifications
+- Documentation: docs/ (normative product and engineering specification)
+- Brand assets: assets/ (canonical monochrome SVG sources and generated media)
 - Repository: https://github.com/hieudoanm/companion.aldi.co.uk
 
 Product names, images, prices, and catalogue data remain the property of Aldi.

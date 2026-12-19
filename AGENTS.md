@@ -16,6 +16,10 @@ product explorer.
   `packages/data`.
 - `packages/data/aldi-products.sqlite` — derived canonical database; do not
   commit it.
+- `docs/` — normative product and engineering specification. Keep the numbered
+  documents synchronized with behaviour changes.
+- `assets/` — canonical monochrome branding/demo SVGs, generated PNGs, and
+  synchronization scripts. See `assets/AGENTS.md` before editing brand assets.
 
 ## Commands
 
@@ -31,6 +35,8 @@ pnpm test
 pnpm data:test      # pytest in packages/data
 pnpm data:summary   # SQLite summary
 pnpm data:sync      # live network ingestion + static JSON export
+./assets/svg-to-png.sh   # regenerate assets/**/png from canonical SVGs
+./assets/sync-assets.sh  # sync branding into packages/landing/public
 ```
 
 From `packages/data`:
@@ -55,7 +61,12 @@ make query Q=milk
   reserved for errors. Do not introduce Aldi blue/orange or other accent hues.
   Product photographs may naturally contain color because they are content.
 - **Iconography** uses `react-icons/pi`; the navigation mark is
-  `PiBarcodeBold`, passed through `Navbar`'s `mark` prop.
+  `PiBarcodeBold`, passed through `Navbar`'s `mark` prop. Canonical brand SVGs
+  in `assets/branding/svg/` must use the same Phosphor barcode-scan lineage,
+  remain monochrome, and never use Aldi's logo or trade dress.
+- **Documentation synchronization.** Behavioural changes to routes, data
+  contracts, meal-deal rules, validation, deployment, or operations must be
+  reflected in the relevant numbered file under `docs/`.
 - **Shared molecules.** `CTA`, `Features`, `Footer`, `Hero`, `SectionHead`, and
   `ThemeToggle` follow the neighbouring landing-package conventions. `Navbar`
   and `Terminal` deliberately diverge here to support the Pi icon mark, mobile
@@ -83,3 +94,6 @@ make query Q=milk
 - If `catalogue.json` changes, verify product counts, department counts, brand
   counts, and price statistics in the UI; SQLite aliases can otherwise cause
   incorrect grouped export counts.
+- If canonical brand SVGs change, `./assets/svg-to-png.sh` and
+  `./assets/sync-assets.sh` complete successfully and generated PNG/ICO outputs
+  are included in the same change.
