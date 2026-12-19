@@ -1,0 +1,14 @@
+node_modules/
+pnpm-lock.yaml
+.next/
+out/
+coverage/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.turbo/
+
+packages/landing/src/data/catalogue.json
+packages/landing/next-env.d.ts
+packages/landing/AGENTS.md

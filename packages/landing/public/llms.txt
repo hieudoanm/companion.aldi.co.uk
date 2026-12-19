@@ -1,0 +1,10 @@
+# Aldi UK Companion
+
+Unofficial static product catalogue explorer for public Aldi UK product and price data, including strict sub-£2 student meal-deal baskets.
+
+- Data ingestion: packages/data (Python, uv, SQLite)
+- Static site: packages/landing (Next.js, Tailwind CSS, daisyUI)
+- Meal deals: whole-pack checkout baskets, not per-serving or dietary certifications
+- Repository: https://github.com/hieudoanm/companion.aldi.co.uk
+
+Product names, images, prices, and catalogue data remain the property of Aldi.
