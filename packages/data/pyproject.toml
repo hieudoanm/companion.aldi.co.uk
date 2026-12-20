@@ -5,7 +5,7 @@ description = "Aldi UK public product catalogue downloader, SQLite store, and st
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "requests==2.33.0",
+    "requests==2.34.2",
 ]
 
 [project.scripts]
