@@ -6,6 +6,16 @@
 
 **Live site:** <https://hieudoanm.github.io/companion.aldi.co.uk/>
 
+## Screenshots
+
+![Terminal demo](assets/demo/png/terminal.png)
+
+| | |
+| --- | --- |
+| ![Meal deals](packages/landing/screenshots/01-meal-deals.png) | ![Products](packages/landing/screenshots/02-products.png) |
+| ![Data explorer](packages/landing/screenshots/03-data.png) |  |
+
+
 ## Features
 
 - **Complete catalogue ingestion** — deterministic pagination through the public product-search endpoint with bounded concurrency, retries, and schema validation.
