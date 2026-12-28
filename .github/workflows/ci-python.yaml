@@ -5,9 +5,17 @@ permissions:
 
 on:
   push:
+    paths:
+      - '.github/workflows/ci-python.yaml'
+      - '.ovm.toml'
+      - packages/data/**
     branches:
       - master
   pull_request:
+    paths:
+      - '.github/workflows/ci-python.yaml'
+      - '.ovm.toml'
+      - packages/data/**
     branches:
       - master
   workflow_dispatch:
