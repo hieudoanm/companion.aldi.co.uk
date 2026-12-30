@@ -15,7 +15,6 @@
 | ![Meal deals](packages/landing/screenshots/01-meal-deals.png) | ![Products](packages/landing/screenshots/02-products.png) |
 | ![Data explorer](packages/landing/screenshots/03-data.png) |  |
 
-
 ## Features
 
 - **Complete catalogue ingestion** — deterministic pagination through the public product-search endpoint with bounded concurrency, retries, and schema validation.
@@ -26,26 +25,6 @@
 - **Useful filters** — query text, department, leaf category, brand, price bounds, sorting, pagination, product images, shelf prices, and unit prices.
 - **CSV export** — download exactly the currently filtered catalogue rows.
 - **Monochrome interface** — black/white light and dark themes, with red reserved for errors.
-
-## Repository structure
-
-```text
-companion.aldi.co.uk/
-├── packages/
-│   ├── data/                    # Python + uv ingestion pipeline → SQLite
-│   │   ├── src/aldi_data/       # API client, database writer, CLI, static export
-│   │   └── tests/               # synthetic-payload pytest suite
-│   └── landing/                 # Next.js 16 static-export application
-│       ├── src/app/             # /, /meal-deals/, /products/, /data/, metadata routes
-│       ├── src/components/      # shared molecules + catalogue explorer
-│       ├── src/data/            # committed SQLite-derived catalogue.json
-│       └── src/lib/             # product filtering, CSV, meal-deal engine, tests
-├── docs/                        # normative product + engineering specification
-├── assets/                      # canonical monochrome branding/demo SVGs + generators
-├── .github/workflows/ci.yaml    # Python tests, landing quality, Pages deployment
-├── pnpm-workspace.yaml          # JavaScript workspace
-└── turbo.json                   # landing task orchestration
-```
 
 ## Requirements
 
@@ -131,18 +110,6 @@ Canonical monochrome branding and terminal-demo sources live in [`assets/`](asse
 ```
 
 The brand mark uses the same Phosphor `PiBarcodeBold` lineage as the application's `react-icons/pi` navigation mark. It is not an Aldi logo and does not use Aldi trade dress.
-
-## Validation
-
-```bash
-pnpm typecheck
-pnpm lint
-pnpm test
-pnpm build
-pnpm data:test
-```
-
-`pnpm build` produces the static site in `packages/landing/out/` for GitHub Pages.
 
 ## Data and attribution
 
